@@ -299,6 +299,9 @@ a:hover { color: var(--pink-dark); }
   .footer-inner { flex-direction: column; text-align: center; }
 }
 
+/* Footer: 10pt text, underlined author link */
+.footer-inner { font-size: 10pt; }
+.footer-inner .author-link { text-decoration: underline; }
 @media (prefers-reduced-motion: reduce) {
   * { transition: none !important; }
 }
